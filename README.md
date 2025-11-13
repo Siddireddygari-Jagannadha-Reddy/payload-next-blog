@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Payload CMS + Next.js Blog
 
 A full-stack blog application with Payload CMS backend and Next.js frontend.
@@ -120,3 +121,4 @@ Both services need to be running simultaneously:
 ## License
 
 MIT
+
